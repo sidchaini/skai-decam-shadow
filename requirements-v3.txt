@@ -1,0 +1,13 @@
+seldon_core @ git+https://github.com/skai-institute/seldon.git@575c4d65afe38661d22b0c6d0dd3ce3290650c59
+torch==2.15.0
+lightning==2.6.6
+ipykernel==7.4.0
+light-curve[full]==0.14.0
+distclassipy==0.2.3
+numpy==2.5.5
+polars==2.2.0
+scipy==1.18.1
+scikit-learn==1.9.1
+umap-learn==0.6.0
+matplotlib==3.11.2
+sncosmo==2.13.2
